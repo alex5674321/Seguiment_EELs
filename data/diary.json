@@ -488,6 +488,18 @@
       "minutes": 120,
       "project": "d0d057bb-6983-41b3-b11c-629f12b7e5f4",
       "description": ""
+    },
+    {
+      "id": "b2ae4f55-0e5f-496c-8072-497841e599d4",
+      "type": "activity",
+      "title": "CrossExamination Traducció Sonia",
+      "date": "2026-11-23",
+      "start": "10:00",
+      "endDate": "2026-11-23",
+      "end": "12:00",
+      "minutes": 120,
+      "project": "d0d057bb-6983-41b3-b11c-629f12b7e5f4",
+      "description": ""
     }
   ],
   "notes": [],
