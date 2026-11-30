@@ -524,6 +524,18 @@
       "minutes": 90,
       "project": "d0d057bb-6983-41b3-b11c-629f12b7e5f4",
       "description": ""
+    },
+    {
+      "id": "6687a660-d74f-47f1-9573-e0d1828b9ede",
+      "type": "activity",
+      "title": "Canvis en Traduccions",
+      "date": "2026-11-26",
+      "start": "13:30",
+      "endDate": "2026-11-26",
+      "end": "14:45",
+      "minutes": 75,
+      "project": "d0d057bb-6983-41b3-b11c-629f12b7e5f4",
+      "description": ""
     }
   ],
   "notes": [],
