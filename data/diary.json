@@ -579,6 +579,18 @@
       "minutes": 60,
       "project": "5a4162d8-97cf-45ca-92d9-c1971adf6c9c",
       "description": "(Mostrar descargas per tal de no fer ús d'una altra URL)"
+    },
+    {
+      "id": "a4517492-1d2e-4114-af0b-9a2bbaa0f0f4",
+      "type": "activity",
+      "title": "Investigar com millorar Web Marian",
+      "date": "2026-11-28",
+      "start": "12:00",
+      "endDate": "2026-11-28",
+      "end": "13:00",
+      "minutes": 60,
+      "project": "5a4162d8-97cf-45ca-92d9-c1971adf6c9c",
+      "description": ""
     }
   ],
   "notes": [],
